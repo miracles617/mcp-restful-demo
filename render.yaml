@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mcp-restful-service
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/users
